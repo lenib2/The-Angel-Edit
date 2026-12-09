@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Angel Edit</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Playfair+Display:ital,wght@0,500;1,500&family=Bodoni+Moda:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="rahmen">
+    <header>
+      <a href="#/home"><h1 class="elegant">The Angel Edit</h1></a>
+      <p id="untertitel"></p>
+    </header>
+    <nav id="nav"></nav>
+    <main id="inhalt"></main>
+    <footer>
+      <strong>THE ANGEL EDIT</strong>
+      <p>of course angels are real, i exist</p>
+      <p class="klein"><a href="#/about">About</a> · <a href="#/guestbook">Guestbook</a> · <a href="#/datenschutz">Datenschutz</a> · <a href="#/impressum">Impressum</a></p>
+    </footer>
+  </div>
+
+  <!-- Player: außerhalb von <main>, bleibt beim Seitenwechsel stehen -->
+  <audio id="audio"></audio>
+  <div id="player">
+    <div id="info"><span id="titel">nothing playing yet</span>
+      <label>volume <input id="lautstaerke" type="range" min="0" max="1" step="0.05" value="0.7"></label>
+    </div>
+    <button id="weiter" type="button" aria-label="next song">⏭&#xFE0E;</button>
+    <button id="play" type="button" aria-label="play">▶&#xFE0E;</button>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
